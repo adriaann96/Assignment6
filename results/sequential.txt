@@ -1,0 +1,11 @@
+Weights loaded successfully!
+Backend: Sequential
+Iterations: 1000
+Flat total ms: 278.613
+Flat latency ms: 0.278612
+Flat throughput: 3589.21
+Hierarchy total ms: 57.1599
+Hierarchy latency ms: 0.0571599
+Hierarchy throughput: 17494.8
+Checksum Flat: 8000
+Checksum Hierarchy: 8000

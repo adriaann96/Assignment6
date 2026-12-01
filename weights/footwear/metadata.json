@@ -1,0 +1,46 @@
+{
+    "model": "footwear",
+    "dtype": "float32",
+    "parameters": 25219,
+    "checkpoint_sha256": "39b50df76ba96e4660aeab05f605bffd11dc03b39e676ef4f38764b0a7124a3b",
+    "tensors": [
+        {
+            "name": "network.1.weight",
+            "file": "network_1_weight.bin",
+            "shape": [
+                32,
+                784
+            ],
+            "elements": 25088,
+            "bytes": 100352
+        },
+        {
+            "name": "network.1.bias",
+            "file": "network_1_bias.bin",
+            "shape": [
+                32
+            ],
+            "elements": 32,
+            "bytes": 128
+        },
+        {
+            "name": "network.3.weight",
+            "file": "network_3_weight.bin",
+            "shape": [
+                3,
+                32
+            ],
+            "elements": 96,
+            "bytes": 384
+        },
+        {
+            "name": "network.3.bias",
+            "file": "network_3_bias.bin",
+            "shape": [
+                3
+            ],
+            "elements": 3,
+            "bytes": 12
+        }
+    ]
+}

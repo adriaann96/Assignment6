@@ -1,0 +1,15 @@
+Weights loaded successfully!
+Test data loaded successfully!
+Backend: Sequential
+Iterations: 10000
+Flat total ms: 2711.35
+Flat latency ms: 0.271135
+Flat throughput: 3688.2
+Flat accuracy: 88.81%
+Hierarchy total ms: 969.649
+Hierarchy latency ms: 0.0969649
+Hierarchy throughput: 10313
+Hierarchy accuracy: 88.24%
+Checksum Flat: 44724
+Checksum Hierarchy: 45023
+Predictions saved successfully!

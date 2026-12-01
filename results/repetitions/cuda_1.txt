@@ -1,0 +1,15 @@
+Weights loaded successfully!
+Test data loaded successfully!
+Backend: CUDA
+Iterations: 10000
+Flat total ms: 1579.63
+Flat latency ms: 0.157963
+Flat throughput: 6330.58
+Flat accuracy: 88.81%
+Hierarchy total ms: 1388.13
+Hierarchy latency ms: 0.138813
+Hierarchy throughput: 7203.91
+Hierarchy accuracy: 88.24%
+Checksum Flat: 44724
+Checksum Hierarchy: 45023
+Predictions saved successfully!

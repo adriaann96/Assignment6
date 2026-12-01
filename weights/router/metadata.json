@@ -1,0 +1,46 @@
+{
+    "model": "router",
+    "dtype": "float32",
+    "parameters": 50500,
+    "checkpoint_sha256": "11bf74cc483f6219c6c217104a623618d4858396dc7883f0305898a52a1f5398",
+    "tensors": [
+        {
+            "name": "network.1.weight",
+            "file": "network_1_weight.bin",
+            "shape": [
+                64,
+                784
+            ],
+            "elements": 50176,
+            "bytes": 200704
+        },
+        {
+            "name": "network.1.bias",
+            "file": "network_1_bias.bin",
+            "shape": [
+                64
+            ],
+            "elements": 64,
+            "bytes": 256
+        },
+        {
+            "name": "network.3.weight",
+            "file": "network_3_weight.bin",
+            "shape": [
+                4,
+                64
+            ],
+            "elements": 256,
+            "bytes": 1024
+        },
+        {
+            "name": "network.3.bias",
+            "file": "network_3_bias.bin",
+            "shape": [
+                4
+            ],
+            "elements": 4,
+            "bytes": 16
+        }
+    ]
+}

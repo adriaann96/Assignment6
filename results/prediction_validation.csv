@@ -1,0 +1,7 @@
+backend,model,total_images,matches,differences,agreement
+OpenMP,flat,10000,10000,0,100.0
+OpenMP,hierarchy,10000,10000,0,100.0
+SIMD NEON,flat,10000,10000,0,100.0
+SIMD NEON,hierarchy,10000,10000,0,100.0
+CUDA,flat,10000,10000,0,100.0
+CUDA,hierarchy,10000,10000,0,100.0

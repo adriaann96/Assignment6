@@ -1,0 +1,16 @@
+Effective threads: 8
+Weights loaded successfully!
+Test data loaded successfully!
+Backend: OpenMP
+Iterations: 10000
+Flat total ms: 1679.58
+Flat latency ms: 0.167958
+Flat throughput: 5953.87
+Flat accuracy: 88.81%
+Hierarchy total ms: 1391.55
+Hierarchy latency ms: 0.139155
+Hierarchy throughput: 7186.25
+Hierarchy accuracy: 88.24%
+Checksum Flat: 44724
+Checksum Hierarchy: 45023
+Predictions saved successfully!

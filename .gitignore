@@ -1,0 +1,28 @@
+# Entorno virtual
+.venv/
+venv/
+
+# Archivos de Python
+__pycache__/
+*.pyc
+
+# Archivos de macOS
+.DS_Store
+
+# Respaldos
+*.bak
+*.predbackup
+
+# Archivos comprimidos
+*.zip
+
+# Ejecutables compilados
+backends/sequential
+backends/openmp
+backends/simd
+backends/cuda
+backends/test_openmp
+
+# Configuracion local
+.vscode/
+*.code-workspace

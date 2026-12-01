@@ -1,0 +1,5 @@
+requested_threads,effective_threads,flat_ms,hierarchy_ms
+1,1,2686,984.043
+2,2,2034.35,1002.34
+4,4,1334.04,1096.53
+8,8,1889.26,1521.84

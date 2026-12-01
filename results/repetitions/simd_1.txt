@@ -1,0 +1,15 @@
+Weights loaded successfully!
+Test data loaded successfully!
+Backend: SIMD NEON
+Iterations: 10000
+Flat total ms: 388.692
+Flat latency ms: 0.0388692
+Flat throughput: 25727.3
+Flat accuracy: 88.81%
+Hierarchy total ms: 145.95
+Hierarchy latency ms: 0.014595
+Hierarchy throughput: 68516.5
+Hierarchy accuracy: 88.24%
+Checksum Flat: 44724
+Checksum Hierarchy: 45023
+Predictions saved successfully!

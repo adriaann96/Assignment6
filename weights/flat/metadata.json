@@ -1,0 +1,65 @@
+{
+    "model": "flat",
+    "dtype": "float32",
+    "parameters": 235146,
+    "checkpoint_sha256": "324c96923a7a30f64fb09e5d79d61ac26ac70985f6cdb8818b985b74a3110754",
+    "tensors": [
+        {
+            "name": "network.1.weight",
+            "file": "network_1_weight.bin",
+            "shape": [
+                256,
+                784
+            ],
+            "elements": 200704,
+            "bytes": 802816
+        },
+        {
+            "name": "network.1.bias",
+            "file": "network_1_bias.bin",
+            "shape": [
+                256
+            ],
+            "elements": 256,
+            "bytes": 1024
+        },
+        {
+            "name": "network.3.weight",
+            "file": "network_3_weight.bin",
+            "shape": [
+                128,
+                256
+            ],
+            "elements": 32768,
+            "bytes": 131072
+        },
+        {
+            "name": "network.3.bias",
+            "file": "network_3_bias.bin",
+            "shape": [
+                128
+            ],
+            "elements": 128,
+            "bytes": 512
+        },
+        {
+            "name": "network.5.weight",
+            "file": "network_5_weight.bin",
+            "shape": [
+                10,
+                128
+            ],
+            "elements": 1280,
+            "bytes": 5120
+        },
+        {
+            "name": "network.5.bias",
+            "file": "network_5_bias.bin",
+            "shape": [
+                10
+            ],
+            "elements": 10,
+            "bytes": 40
+        }
+    ]
+}
